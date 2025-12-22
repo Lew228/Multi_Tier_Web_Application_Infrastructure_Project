@@ -8,16 +8,16 @@
 **Installing Terraform (using Bash):**
 
   1. **Update your system and install necessary packages:**
-        sudo apt-get update && sudo apt-get install -y gnupg software-properties-common curl
-  2. **Add the HashiCorp GPG key:**
-        curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg
-  3. **Add the official HashiCorp Linux repository:**
-        echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list
-  4. **Update your package information and install Terraform:**
-        sudo apt-get update && sudo apt-get install terraform
-  5. **Verify the Installation**
+        `sudo apt-get update && sudo apt-get install -y gnupg software-properties-common curl`
+  3. **Add the HashiCorp GPG key:**
+        `curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp-archive-keyring.gpg`
+  4. **Add the official HashiCorp Linux repository:**
+        `echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp.list`
+  5. **Update your package information and install Terraform:**
+        `sudo apt-get update && sudo apt-get install terraform`
+  6. **Verify the Installation**
         - After installation, open a new terminal window and verify it worked by checking the version:
-          terraform --version
+          `terraform --version`
 
 ## Features
 
